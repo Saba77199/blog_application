@@ -15,7 +15,7 @@ public class SwaggerConfig {
 	public static final String SECURITY_SCHEME_NAME = "bearerAuth";
 
 	@Bean
-	public OpenAPI api() {
+	OpenAPI api() {
 		return new OpenAPI()
 				.info(new Info().title("Bloggling Application : Blog App Apis")
 						.description("Api documentation for Blog Application").version("1.0.0"))
